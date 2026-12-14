@@ -1,0 +1,479 @@
+row,account,relationship,owner_name,owner_domain,seller_type
+6 bhaskar.com,pub-0283997907865840,DIRECT,Skyline Digital,not shown,PUBLISHER
+6 bhaskar.com,pub-0391026477322409,DIRECT,not shown,not shown,not listed
+6 bhaskar.com,pub-1051504991213440,RESELLER,"Duration Media, LLC",durationmedia.net,BOTH
+6 bhaskar.com,pub-1325340429823502,RESELLER,Adpushup Inc.,adpushup.com,PUBLISHER
+6 bhaskar.com,pub-1682595508078257,RESELLER,Voise Tech Limited,voisetech.com,BOTH
+6 bhaskar.com,pub-1714061154748628,RESELLER,Streamlyn Semisoft Private Limited,tapmind.com,BOTH
+6 bhaskar.com,pub-2403018226404213,RESELLER,Ellipsis Limited,vdo.ai,BOTH
+6 bhaskar.com,pub-2561470205289901,RESELLER,Readwhere Digital DMCC,readwhere.digital,BOTH
+6 bhaskar.com,pub-2661397759906392,RESELLER,not shown,not shown,not listed
+6 bhaskar.com,pub-2726387970108209,DIRECT,D B CORP LIMITED - DIGITAL DIVISION,not shown,PUBLISHER
+6 bhaskar.com,pub-2730263451308801,RESELLER,Unibot,unibots.in,BOTH
+6 bhaskar.com,pub-2930805104418204,RESELLER,Yediot Internet,adipolo.com,BOTH
+6 bhaskar.com,pub-3191894791526522,RESELLER,not shown,not shown,not listed
+6 bhaskar.com,pub-3872674820285626,RESELLER,RTB DEMAND PTE. LTD.,rtbdemand.com,BOTH
+6 bhaskar.com,pub-3977122154505186,RESELLER,INCREMENTX PRIVATE LIMITED,incrementx.com,BOTH
+6 bhaskar.com,pub-3985955077200088,DIRECT,D B CORP LIMITED - DIGITAL DIVISION,bhaskar.com,PUBLISHER
+6 bhaskar.com,pub-3990748024667386,RESELLER,not shown,not shown,not listed
+6 bhaskar.com,pub-4282252113865235,RESELLER,Vidazoo Ltd,vidazoo.com,BOTH
+6 bhaskar.com,pub-4298468747313319,RESELLER,GENIEE ADTECH - FZCO,adpushup.com,BOTH
+6 bhaskar.com,pub-4586415728471297,DIRECT,Playstream,playstream.media,BOTH
+6 bhaskar.com,pub-4586415728471297,RESELLER,Playstream,playstream.media,BOTH
+6 bhaskar.com,pub-4836542095728076,RESELLER,Medmob,pmbmonetize.com,BOTH
+6 bhaskar.com,pub-5200956238394958,RESELLER,not shown,not shown,not listed
+6 bhaskar.com,pub-5894843607713008,DIRECT,not shown,not shown,not listed
+6 bhaskar.com,pub-6070398767421094,RESELLER,Mediology Software Private Limited,rwadx.com,BOTH
+6 bhaskar.com,pub-6110672335579159,RESELLER,not shown,not shown,not listed
+6 bhaskar.com,pub-6645287046856849,DIRECT,not shown,not shown,not listed
+6 bhaskar.com,pub-6716225838534735,RESELLER,Germane Media LLC,thegermanemedia.com,BOTH
+6 bhaskar.com,pub-6939370777058488,DIRECT,D B CORP LIMITED - DIGITAL DIVISION,bhaskar.com,PUBLISHER
+6 bhaskar.com,pub-7002491002409919,RESELLER,not shown,not shown,not listed
+6 bhaskar.com,pub-7094677798399606,RESELLER,Zero1 Inc,atlas5.co,BOTH
+6 bhaskar.com,pub-7114971906786170,RESELLER,Target Video GmbH,target-video.com,BOTH
+6 bhaskar.com,pub-7279729872265667,RESELLER,not shown,not shown,not listed
+6 bhaskar.com,pub-7470290111873442,RESELLER,Adomega Mena FZC,adomega.in,PUBLISHER
+6 bhaskar.com,pub-8309773808661346,RESELLER,"WMG INTERNATIONAL, INC.",adwmg.com,BOTH
+6 bhaskar.com,pub-8431644635469171,DIRECT,Digital Solution International Company Limited,ad360.live,PUBLISHER
+6 bhaskar.com,pub-8584156348842922,DIRECT,ADSOLUT TECHNOLOGY SERVICES L.L.C,adsolut.in,BOTH
+6 bhaskar.com,pub-8584156348842922,RESELLER,ADSOLUT TECHNOLOGY SERVICES L.L.C,adsolut.in,BOTH
+6 bhaskar.com,pub-8622186303703569,DIRECT,not shown,not shown,not listed
+6 bhaskar.com,pub-8655001720710332,RESELLER,not shown,not shown,not listed
+6 bhaskar.com,pub-8686615022940025,RESELLER,TapMind Technologies Pte Ltd,tapmind.com,BOTH
+6 bhaskar.com,pub-8856559311549217,RESELLER,Datawrkz Pte Ltd,datawrkz.com,BOTH
+6 bhaskar.com,pub-8863191426564274,RESELLER,Vidgyor Media Technologies Pvt. Ltd.,vidgyor.com,BOTH
+6 bhaskar.com,pub-8933329999391104,RESELLER,Adpushup Inc.,adpushup.com,BOTH
+6 bhaskar.com,pub-9035087792692775,RESELLER,WebTVAsia Sdn Bhd,webtvasia.com,BOTH
+6 bhaskar.com,pub-9135355251665930,RESELLER,Greeter HOLDINGS LTD,opamarketplace.com,BOTH
+6 bhaskar.com,pub-9293642373617664,DIRECT,not shown,not shown,not listed
+6 bhaskar.com,pub-9989685810655749,RESELLER,Adster Corp,adster.tech,BOTH
+12 Way2News,pub-0796790890307838,RESELLER,Ampliffy,ampliffy.com,PUBLISHER
+12 Way2News,pub-0802393472674142,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-1007243183987880,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-1016699128143700,RESELLER,Yodo1 Hong Kong Limited,yodo1.com,BOTH
+12 Way2News,pub-1028555168989067,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-1042065424731519,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-1066013786354051,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-1067096714830367,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-1067374679252537,RESELLER,GreedyGame Media Pvt Ltd,greedygame.com,BOTH
+12 Way2News,pub-1112408949998824,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-1123187419349434,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-1131643905879398,DIRECT,not shown,not shown,not listed
+12 Way2News,pub-1136399914339416,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-1179533588072159,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-1184418782587858,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-1218638409699357,DIRECT,not shown,not shown,not listed
+12 Way2News,pub-1232265399417302,RESELLER,Ad4Game Inc,a4g.com,BOTH
+12 Way2News,pub-1242919481681623,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-1301437885275944,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-1382941877059858,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-1386280613967939,DIRECT,Hoopla Digital Ltd,hoopladigital.co.uk,BOTH
+12 Way2News,pub-1386280613967939,RESELLER,Hoopla Digital Ltd,hoopladigital.co.uk,BOTH
+12 Way2News,pub-1397304444777573,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-1408600219894484,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-1417503959751610,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-1445124227475821,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-1446315576654933,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-1454661499857460,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-1513287762611009,RESELLER,Kidoodle Inc.,kidoodle.tv,PUBLISHER
+12 Way2News,pub-1566698467413226,DIRECT,not shown,not shown,not listed
+12 Way2News,pub-1569660258247631,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-1583775882585300,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-1587533402722030,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-1612646939274407,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-1615310408372741,DIRECT,not shown,not shown,PUBLISHER
+12 Way2News,pub-1674355862393918,DIRECT,not shown,not shown,not listed
+12 Way2News,pub-1682595508078257,RESELLER,Voise Tech Limited,voisetech.com,BOTH
+12 Way2News,pub-1688327249268695,DIRECT,not shown,not shown,not listed
+12 Way2News,pub-1714061154748628,DIRECT,Streamlyn Semisoft Private Limited,tapmind.com,BOTH
+12 Way2News,pub-1714061154748628,RESELLER,Streamlyn Semisoft Private Limited,tapmind.com,BOTH
+12 Way2News,pub-1724230173714267,RESELLER,PRIMELINK GOODS WHOLESALERS CO. L.L.C,visualads.com,BOTH
+12 Way2News,pub-1746135690540379,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-1749596215207712,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-1756723084695688,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-1779030241793474,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-1781853254296294,DIRECT,not shown,not shown,not listed
+12 Way2News,pub-1782014328826919,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-1805857127139471,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-1826012253454952,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-1840732889143743,DIRECT,Ascendeum Private Limited,ascendeum.com,BOTH
+12 Way2News,pub-1840732889143743,RESELLER,Ascendeum Private Limited,ascendeum.com,BOTH
+12 Way2News,pub-1846978517724062,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-1873214677563080,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-1995591585705384,DIRECT,not shown,not shown,not listed
+12 Way2News,pub-2081661684356063,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-2085247160344713,DIRECT,not shown,not shown,PUBLISHER
+12 Way2News,pub-2114251433804374,DIRECT,not shown,not shown,not listed
+12 Way2News,pub-2155800944799166,DIRECT,not shown,not shown,not listed
+12 Way2News,pub-2166839572201641,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-2233829666677759,DIRECT,not shown,not shown,PUBLISHER
+12 Way2News,pub-2290755540215120,RESELLER,Affinity Global Advertising Private Limited,mcanvas.com,BOTH
+12 Way2News,pub-2296158499610970,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-2325473850364670,RESELLER,Twist - Boldwin,bold-win.com,BOTH
+12 Way2News,pub-2389785731064442,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-2393320645055022,RESELLER,FatChilli Advertising s.r.o.,fatchillimedia.com,BOTH
+12 Way2News,pub-2403018226404213,RESELLER,Ellipsis Limited,vdo.ai,BOTH
+12 Way2News,pub-2421298623506205,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-2463710803755261,DIRECT,not shown,not shown,not listed
+12 Way2News,pub-2505569504233831,DIRECT,Prashanth Balakrishna Shetty,not shown,PUBLISHER
+12 Way2News,pub-2529730318743010,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-2541026450824034,DIRECT,not shown,not shown,not listed
+12 Way2News,pub-2546723854745675,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-2559804663531252,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-2561470205289901,DIRECT,Readwhere Digital DMCC,readwhere.digital,BOTH
+12 Way2News,pub-2561470205289901,RESELLER,Readwhere Digital DMCC,readwhere.digital,BOTH
+12 Way2News,pub-2567639046548006,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-2585781838920458,RESELLER,MoMagic Technologies Pvt. (H.K.) ltd,momagic.com,BOTH
+12 Way2News,pub-2670847275628346,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-2676898002317977,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-2696024180811623,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-2736148154525231,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-2749054827332983,DIRECT,GreedyGame Inc.,not shown,PUBLISHER
+12 Way2News,pub-2749054827332983,RESELLER,GreedyGame Inc.,not shown,PUBLISHER
+12 Way2News,pub-2755594951233976,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-2843405949989126,DIRECT,Maelico LTD,hyperaudience.com,PUBLISHER
+12 Way2News,pub-2843405949989126,RESELLER,Maelico LTD,hyperaudience.com,PUBLISHER
+12 Way2News,pub-2844202291629900,DIRECT,not shown,not shown,not listed
+12 Way2News,pub-2859741157119522,DIRECT,not shown,not shown,not listed
+12 Way2News,pub-2895918678685717,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-2913306354793884,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-2915053785761950,RESELLER,Rockolmo LLC,kickads.mobi,BOTH
+12 Way2News,pub-2922360811902633,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-2923085774557613,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-2930641938057837,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-2930805104418204,RESELLER,Yediot Internet,adipolo.com,BOTH
+12 Way2News,pub-2983199055412982,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-2993490066437361,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-3076479851646180,DIRECT,Readwhere Digital DMCC,not shown,PUBLISHER
+12 Way2News,pub-3099359162317582,DIRECT,Ascendeum Co.,ascendeum.com,BOTH
+12 Way2News,pub-3115847076379615,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-3184487253168181,RESELLER,Appbroda Tech FZCO,appbroda.com,BOTH
+12 Way2News,pub-3232748778987430,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-3288913209416419,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-3351228674733191,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-3352248693972437,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-3357809309522484,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-3366135793638810,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-3389025920703065,RESELLER,Maiden Marketing India Private Limited,anymanager.io,BOTH
+12 Way2News,pub-3399477547144215,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-3411322006033651,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-3435895124262749,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-3446133328234691,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-3448298675278587,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-3494520468788589,DIRECT,Vuukle DMCC,vuukle.com,BOTH
+12 Way2News,pub-3494520468788589,RESELLER,Vuukle DMCC,vuukle.com,BOTH
+12 Way2News,pub-3498621770772255,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-3501222177128920,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-3514974580253467,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-3518376124248876,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-3519416501082007,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-3558071773532797,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-3559928543431366,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-3565385483761681,RESELLER,"DIDNA, INC.",didna.io,BOTH
+12 Way2News,pub-3578911249745205,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-3579671876215654,RESELLER,Datability Solutions INC,not shown,PUBLISHER
+12 Way2News,pub-3583440876158566,DIRECT,Carian Ltd,not shown,PUBLISHER
+12 Way2News,pub-3619045887187031,RESELLER,Premium Publicidade e Marketing Ltda,premiumads.com.br,BOTH
+12 Way2News,pub-3689007976551945,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-3701696481967406,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-3720236679877161,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-3726466083448221,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-3762530694762872,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-3769010358500643,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-3790066164809976,DIRECT,Datability Technologies LLC,izooto.com,PUBLISHER
+12 Way2News,pub-3872674820285626,RESELLER,RTB DEMAND PTE. LTD.,rtbdemand.com,BOTH
+12 Way2News,pub-3939366848120024,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-3960095709930134,RESELLER,152 Media,152media.info,BOTH
+12 Way2News,pub-3977122154505186,RESELLER,INCREMENTX PRIVATE LIMITED,incrementx.com,BOTH
+12 Way2News,pub-3990748024667386,DIRECT,not shown,not shown,not listed
+12 Way2News,pub-3990748024667386,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-4036262865912199,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-4072480184158473,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-4094944946055600,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-4116830870570900,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-4125454196932019,RESELLER,BX Network Solutions LLC,bxnetsol.com,BOTH
+12 Way2News,pub-4178395607302395,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-4179456834830998,DIRECT,not shown,not shown,not listed
+12 Way2News,pub-4221086925575677,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-4230066228078104,DIRECT,not shown,not shown,not listed
+12 Way2News,pub-4234150693554026,DIRECT,not shown,not shown,not listed
+12 Way2News,pub-4236520483129668,DIRECT,not shown,not shown,not listed
+12 Way2News,pub-4272971530084173,RESELLER,Notsy BV,membrana-media.com,BOTH
+12 Way2News,pub-4302937505524479,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-4305474543250232,DIRECT,not shown,not shown,not listed
+12 Way2News,pub-4351014946125871,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-4352589975981753,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-4361635300208436,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-4365500424410027,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-4382508042237338,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-4397644604601927,RESELLER,AddApptr GmbH,addapptr.com,BOTH
+12 Way2News,pub-4416670474617416,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-4426463466017078,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-4501543101544353,DIRECT,MoMagic Technologies Pvt. (H.K.) ltd,momagic.com,PUBLISHER
+12 Way2News,pub-4568609371004228,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-4570209503377081,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-4573231550355221,RESELLER,AdPlus Media Inc.,ad.plus,BOTH
+12 Way2News,pub-4585117081396550,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-4586415728471297,DIRECT,Playstream,playstream.media,BOTH
+12 Way2News,pub-4586415728471297,RESELLER,Playstream,playstream.media,BOTH
+12 Way2News,pub-4596126014303586,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-4663608669273111,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-4686405784285870,RESELLER,GreedyGame Inc.,greedygame.com,BOTH
+12 Way2News,pub-4721306138898395,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-4724751459213906,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-4733953317067609,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-4761312967626093,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-4763421731997030,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-4772742673721775,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-4823174597677232,DIRECT,not shown,not shown,not listed
+12 Way2News,pub-4836542095728076,RESELLER,Medmob,pmbmonetize.com,BOTH
+12 Way2News,pub-4874872157985307,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-4903453974745530,RESELLER,Medmob,adipolosolutions.com,BOTH
+12 Way2News,pub-4940610136949857,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-4964914015319876,DIRECT,not shown,not shown,not listed
+12 Way2News,pub-4973750815225055,DIRECT,"Yodo1, Ltd",yodo1.com,PUBLISHER
+12 Way2News,pub-4995154740825416,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-5022401481132368,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-5060663379040713,DIRECT,Playwire LLC,playwire.com,BOTH
+12 Way2News,pub-5060663379040713,RESELLER,Playwire LLC,playwire.com,BOTH
+12 Way2News,pub-5080521917925781,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-5100289690093715,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-5131514158684562,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-5133112352172296,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-5167955715792896,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-5188806263492516,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-5191294065766875,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-5232394894738087,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-5255050323511546,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-5289985627731322,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-5333220833779174,DIRECT,"Yodo1, Ltd",not shown,PUBLISHER
+12 Way2News,pub-5348345762832984,DIRECT,not shown,not shown,not listed
+12 Way2News,pub-5409643555834632,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-5413329544040947,RESELLER,Cybermedia Singapore,auxoads.com,BOTH
+12 Way2News,pub-5487890496180386,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-5488222186162676,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-5512390705137507,RESELLER,Publishers Revenue Optimization Sp. z o.o.,optad360.com,BOTH
+12 Way2News,pub-5519830896693885,RESELLER,Tomáš Michalák,not shown,PUBLISHER
+12 Way2News,pub-5528090134689036,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-5532824407933629,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-5542928068588343,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-5550573672539025,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-5552768152814778,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-5572725367182117,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-5580537606944457,DIRECT,北京游道易网络文化有限公司,not shown,PUBLISHER
+12 Way2News,pub-5610649146674306,RESELLER,ARSUS TECHNOLOGIES LTD,reklamup.com,BOTH
+12 Way2News,pub-5639266677764893,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-5642283622575845,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-5658298058546536,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-5717092533913515,RESELLER,"Gannett Co., Inc. DBA Gannett Media Corp.",gannett.com,BOTH
+12 Way2News,pub-5731279439926491,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-5747053616045366,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-5761017298734489,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-5777101939808934,DIRECT,not shown,not shown,not listed
+12 Way2News,pub-5781531207509232,DIRECT,Venatus Media,venatus.com,BOTH
+12 Way2News,pub-5781531207509232,RESELLER,Venatus Media,venatus.com,BOTH
+12 Way2News,pub-5784311004955543,DIRECT,"Yodo1, Ltd",not shown,PUBLISHER
+12 Way2News,pub-5790947303910093,DIRECT,not shown,not shown,not listed
+12 Way2News,pub-5842022709630084,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-5848572006993303,RESELLER,NOKTACOM MEDYA INT HIZ SAN TIC AS,not shown,PUBLISHER
+12 Way2News,pub-5855478933643185,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-5855691284660072,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-5917327808416348,DIRECT,Muhamad,howtobuyxmr.com,PUBLISHER
+12 Way2News,pub-5935134472332636,DIRECT,Way2news Private limited,way2news.com,PUBLISHER
+12 Way2News,pub-5962817240974945,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-6006227195339089,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-6035278510550640,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-6063249652248985,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-6070398767421094,DIRECT,Mediology Software Private Limited,rwadx.com,BOTH
+12 Way2News,pub-6070398767421094,RESELLER,Mediology Software Private Limited,rwadx.com,BOTH
+12 Way2News,pub-6121224116993868,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-6140316519202314,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-6146700925554244,RESELLER,Snap Technologies L.L.C-FZ,snaptechnologies.ai,BOTH
+12 Way2News,pub-6177703349262534,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-6200089548495652,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-6214987983594318,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-6254331789601537,RESELLER,HeaderBiddr LLC,not shown,PUBLISHER
+12 Way2News,pub-6305778324459818,DIRECT,not shown,not shown,not listed
+12 Way2News,pub-6314168058065736,RESELLER,Affinity Global Advertising Private Limited,affinity.com,BOTH
+12 Way2News,pub-6322541192886560,RESELLER,Yediot Internet,truvid.com,BOTH
+12 Way2News,pub-6346866704322274,RESELLER,Aniview,aniview.com,BOTH
+12 Way2News,pub-6368989776202215,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-6377053143004106,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-6385783665391092,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-6423716475335625,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-6437111524977299,RESELLER,Mobile Ads SA,pmldigital.com,BOTH
+12 Way2News,pub-6451218169377513,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-6479999173277695,RESELLER,Hindsight Technology Solutions Inc,lhkmedia.io,BOTH
+12 Way2News,pub-6488206828617342,DIRECT,VANPARIYA NIKUNJKUMAR KAMLESHBHAI,napeek.com,PUBLISHER
+12 Way2News,pub-6552175488733768,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-6567165466431368,DIRECT,not shown,not shown,not listed
+12 Way2News,pub-6593523210010154,RESELLER,Empower Ad-Tech FZ-LLC,empower.net,PUBLISHER
+12 Way2News,pub-6600586813016953,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-6613838849592664,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-6635271092066937,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-6691318530454629,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-6692513961423488,DIRECT,not shown,not shown,not listed
+12 Way2News,pub-6705769263151007,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-6716225838534735,RESELLER,Germane Media LLC,thegermanemedia.com,BOTH
+12 Way2News,pub-6726631800845520,DIRECT,DORMKNIGHT PTE. LTD.,gliacloud.com,BOTH
+12 Way2News,pub-6733417337840393,DIRECT,not shown,not shown,not listed
+12 Way2News,pub-6777799555203678,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-6779617548799597,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-6825772095908427,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-6826847218329321,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-6891434002038954,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-6906621024251873,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-6908119317860400,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-6914523826711866,DIRECT,not shown,not shown,not listed
+12 Way2News,pub-6949480713202456,RESELLER,AdSparc Pty Ltd,adsparc.com,BOTH
+12 Way2News,pub-6958444250089465,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-6968738577620513,RESELLER,Advergame Techonologies Private Limited,gamezop.com,BOTH
+12 Way2News,pub-7002491002409919,DIRECT,not shown,not shown,not listed
+12 Way2News,pub-7002491002409919,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-7006241430139468,DIRECT,not shown,not shown,PUBLISHER
+12 Way2News,pub-7014891338788838,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-7024314170352772,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-7027281522468225,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-7042434819470817,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-7094677798399606,RESELLER,Zero1 Inc,atlas5.co,BOTH
+12 Way2News,pub-7114971906786170,RESELLER,Target Video GmbH,target-video.com,BOTH
+12 Way2News,pub-7119804600138686,DIRECT,not shown,not shown,not listed
+12 Way2News,pub-7140337539960654,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-7164839075184456,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-7167853774941043,DIRECT,not shown,not shown,not listed
+12 Way2News,pub-7175073809705118,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-7188592076082444,DIRECT,"YODO1, LTD",not shown,PUBLISHER
+12 Way2News,pub-7214269347534569,RESELLER,TUBIA FZCO,gitberry.com,BOTH
+12 Way2News,pub-7225889822656311,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-7230410112168117,DIRECT,not shown,not shown,not listed
+12 Way2News,pub-7241997729512351,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-7251352906636149,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-7251712046059526,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-7254568324658829,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-7266682227426821,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-7269238500499280,RESELLER,Next Millennium,nextmillennium.io,BOTH
+12 Way2News,pub-7269293042137365,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-7279729872265667,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-7279990999620104,DIRECT,not shown,not shown,not listed
+12 Way2News,pub-7319938082392796,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-7326582034738125,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-7343713940473418,RESELLER,not shown,not shown,PUBLISHER
+12 Way2News,pub-7346848438589249,DIRECT,not shown,not shown,not listed
+12 Way2News,pub-7405960067839260,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-7451214801827081,DIRECT,Jaspal Singh,not shown,PUBLISHER
+12 Way2News,pub-7452201096415972,RESELLER,adbility media GmbH,not shown,PUBLISHER
+12 Way2News,pub-7456932206098519,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-7471191098316515,DIRECT,not shown,not shown,not listed
+12 Way2News,pub-7485985664214691,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-7549676563648442,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-7589629972985255,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-7590859486128552,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-7691237610578883,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-7734005103835923,DIRECT,"Krush Media, LLC",krushmedia.com,PUBLISHER
+12 Way2News,pub-7753401644435830,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-7783789668536580,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-7820153571169863,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-7820948025280373,DIRECT,not shown,not shown,PUBLISHER
+12 Way2News,pub-7844706944143522,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-7884189018013629,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-7901310413525293,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-7922810667403828,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-7952323981180539,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-7955322303263231,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-7958547160057221,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-7983651257838282,RESELLER,Empower Ad-Tech FZ-LLC,empower.net,BOTH
+12 Way2News,pub-8009047503735913,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-8094971273093954,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-8128686401071996,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-8131585741503195,DIRECT,not shown,not shown,PUBLISHER
+12 Way2News,pub-8174961256448791,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-8221793852898543,RESELLER,"VLN Servicios Publicitarios Integrales, SL DBA SunMedia",sunmedia.tv,BOTH
+12 Way2News,pub-8234623508356470,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-8272228863053088,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-8278416939377896,DIRECT,152 Media,not shown,PUBLISHER
+12 Way2News,pub-8309773808661346,RESELLER,"WMG INTERNATIONAL, INC.",adwmg.com,BOTH
+12 Way2News,pub-8345211519904847,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-8360973246914965,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-8366220540116617,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-8376074502148203,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-8428973207370809,DIRECT,START IO INC,start.io,BOTH
+12 Way2News,pub-8428973207370809,RESELLER,START IO INC,start.io,BOTH
+12 Way2News,pub-8431378150853188,RESELLER,MagicBid LLC,magicbid.ai,BOTH
+12 Way2News,pub-8460415690409324,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-8562118329734454,DIRECT,not shown,not shown,not listed
+12 Way2News,pub-8584156348842922,DIRECT,ADSOLUT TECHNOLOGY SERVICES L.L.C,adsolut.in,BOTH
+12 Way2News,pub-8584156348842922,RESELLER,ADSOLUT TECHNOLOGY SERVICES L.L.C,adsolut.in,BOTH
+12 Way2News,pub-8618678329245343,DIRECT,Erelego Digi Media Private Limited,not shown,PUBLISHER
+12 Way2News,pub-8665610237742614,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-8671014778779493,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-8681080530564387,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-8686615022940025,DIRECT,TapMind Technologies Pte Ltd,tapmind.com,BOTH
+12 Way2News,pub-8686615022940025,RESELLER,TapMind Technologies Pte Ltd,tapmind.com,BOTH
+12 Way2News,pub-8712365663617930,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-8728712656723745,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-8730472332781078,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-8731210765202237,RESELLER,Anphonic FZ-LLC,alchemyx.io,BOTH
+12 Way2News,pub-8754757843517208,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-8787923930478618,RESELLER,Truvid Inc,truvid.com,BOTH
+12 Way2News,pub-8810855282919368,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-8839931700647908,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-8856559311549217,RESELLER,Datawrkz Pte Ltd,datawrkz.com,BOTH
+12 Way2News,pub-8863191426564274,RESELLER,Vidgyor Media Technologies Pvt. Ltd.,vidgyor.com,BOTH
+12 Way2News,pub-8876593516978274,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-8932882235595224,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-8997806576737419,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-9006906953070883,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-9027060242650976,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-9051175444104661,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-9058291854443881,RESELLER,AnyMind Group Pte Ltd,anymanager.io,BOTH
+12 Way2News,pub-9059573970340131,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-9062912605098477,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-9084396328078500,DIRECT,not shown,not shown,not listed
+12 Way2News,pub-9086075135303851,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-9115618347595503,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-9119026932363247,DIRECT,not shown,not shown,PUBLISHER
+12 Way2News,pub-9121307026674055,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-9130183266015225,RESELLER,Holywell S.A.,awg.la,BOTH
+12 Way2News,pub-9135355251665930,RESELLER,Greeter HOLDINGS LTD,opamarketplace.com,BOTH
+12 Way2News,pub-9137573150947883,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-9158356860565307,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-9183389018096977,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-9231669983002423,RESELLER,WaardeX OU,not shown,PUBLISHER
+12 Way2News,pub-9234989892882774,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-9249094547602988,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-9292761904775919,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-9298860897894361,RESELLER,YieldMonk Technologies LLC,yieldmonk.com,PUBLISHER
+12 Way2News,pub-9334534838274801,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-9335861904093208,DIRECT,eReleGo Technologies Private Limited,not shown,PUBLISHER
+12 Way2News,pub-9386273929848617,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-9387031444111878,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-9412935608079364,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-9417114411593463,RESELLER,VidCrunch LLC,vidcrunch.com,BOTH
+12 Way2News,pub-9422585382673566,RESELLER,YieldMonk Technologies LLC,yieldmonk.com,BOTH
+12 Way2News,pub-9432736952233018,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-9493002888945144,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-9507503928545238,RESELLER,CRACKLE TECHNOLOGIES PTE. LTD.,crackle.tech,BOTH
+12 Way2News,pub-9507736279911916,RESELLER,not shown,not shown,PUBLISHER
+12 Way2News,pub-9559948135648847,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-9588206629745782,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-9594350368486903,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-9677520871332032,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-9685734445476814,RESELLER,Sharethrough Inc,not shown,PUBLISHER
+12 Way2News,pub-9785926494749298,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-9813568599558685,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-9857612698505806,RESELLER,OMG Studios LTD,omgstudios.com,BOTH
+12 Way2News,pub-9868894901986785,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-9871897611748477,RESELLER,AppLixir Inc,applixir.com,BOTH
+12 Way2News,pub-9875256246856607,DIRECT,集雅科技股份有限公司,gliacloud.com,BOTH
+12 Way2News,pub-9896433127276965,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-9911740406682987,RESELLER,Jungle Technology LLC,thejungletechnology.com,BOTH
+12 Way2News,pub-9917434341153334,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-9919471267424621,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-9923391443733005,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-9944590773577004,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-9975148851865833,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-9977401292436073,RESELLER,GGlobal Online PTE,g-global.net,BOTH
+12 Way2News,pub-9987957461809766,RESELLER,not shown,not shown,not listed
+12 Way2News,pub-9989685810655749,DIRECT,Adster Corp,adster.tech,BOTH
+12 Way2News,pub-9989685810655749,RESELLER,Adster Corp,adster.tech,BOTH
+12 Way2News,pub-9999682275564571,RESELLER,not shown,not shown,not listed

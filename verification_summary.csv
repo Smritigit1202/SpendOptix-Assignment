@@ -1,0 +1,4 @@
+row,url,checked_on,http_status,content_type,DIRECT,RESELLER,top_direct_sellers,result
+3 facebook.com,https://www.facebook.com/ads.txt,2026-12-14,200,text/plain;charset=utf-8,0,0,,No seller lines found
+6 bhaskar.com,https://www.bhaskar.com/ads.txt,2026-12-14,200,text/plain; charset=utf-8,225,590,"google.com, lijit.com, onetag.com, rubiconproject.com, pubmatic.com, themediagrid.com",Seller file read
+12 Way2News,https://www.way2news.com/app-ads.txt,2026-12-14,200,text/plain,1171,6147,"google.com, taboola.com, onetag.com, rubiconproject.com, lijit.com, pubmatic.com",Seller file read

@@ -1,0 +1,17 @@
+row,site_or_app,platform,environment,media_type,reach_m,floor_cpm_inr,language,status,language_tidy,language_suggested,confidence,next_action
+1,JioHotstar,Mobile OTT,"App, OTT",Video,330.0,218,"Hindi, English",Needs verification,"Hindi, English",,,"Get reach date, source and overlap with row 2"
+2,JioHotstar,CTV,CTV,Video,130.4,260,"Hindi, English",Needs verification,"Hindi, English",,,"Get reach date, source and overlap with row 1"
+3,facebook.com,Web,Web/mWeb,Display,315.0,80,English,Supply verification required,English,,,"Confirm placement, inventory owner and buying route"
+4,whatsapp.com,Web,Web/mWeb,Display,45.0,150,English,Supply verification required,English,,,WhatsApp ads are in-app; confirm what this website row is
+5,Netflix,CTV,CTV,Video,30.0,650,"Hindi, English",Availability verification required,"Hindi, English",,,"Confirm India ad inventory, devices and programmatic access"
+6,bhaskar.com,Web,Web/mWeb,Display,31.5,60,Marathi,Language verification required,Marathi,Hindi,Medium,"Evidence is the publisher's Hindi app, not the website"
+7,Dainik Bhaskar,App,App,Display,22.5,60,Hindi,Overlap verification required,Hindi,,,Confirm overlap with row 6
+8,Zee News,App,App,Display,9.0,60,Punjabi,Language verification required,Punjabi,"Hindi, English, Bengali, Gujarati, Kannada, Malayalam, Marathi, Tamil, Telugu",Medium,Store listings do not include Punjabi
+9,ndtv.com,Web,Web/mWeb,Display,45.0,80,English,Overlap verification required,English,,,Confirm overlap with rows 10 and 11
+10,ndtv.in,Web,Web/mWeb,Display,18.0,60,English,Language verification required,English,Hindi,Medium,ndtv.in is the NDTV India (Hindi) website
+11,NDTV,App,App,Display,12.2,80,"English, Hindi",Overlap verification required,"English, Hindi",,,Confirm overlap with rows 9 and 10
+12,Way2News,App,App,Display,13.5,60,Telugu,Language verification required,Telugu,"Telugu, Tamil, Kannada, Hindi, Malayalam, Marathi, Bengali, Gujarati",Medium,Store lists more languages than Telugu
+13,Way2News - Short News App,Mobile OTT,"App, OTT",Video,10.0,60,"Telugu, Tamil, + Hindi",Format verification required,"Telugu, Tamil, Hindi",,,Video/OTT claim for a news app; confirm it differs from row 12
+14,dailyhunt.in,Web,Web/mWeb,Display,13.5,60,Multilingual,Needs verification,Multilingual,,,List each language instead of Multilingual
+15,Roblox,App,App,Display,7.2,60,English,Needs verification,English,,,Check brand safety (many young users)
+16,sarkariresult.com,Web,Web/mWeb,Display,27.0,60,Hindi,Needs verification,Hindi,,,Jobs/results site; do not class as news

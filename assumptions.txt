@@ -1,0 +1,5 @@
+Reach is in millions; its period and method are unknown.
+Floor CPM is in Indian rupees.
+Repeated brands are kept as separate rows and their reach is not added.
+language_tidy changes formatting only. language_suggested is unconfirmed.
+A row with no issue noted is not proven correct.
